@@ -1,6 +1,6 @@
 ## Assalamu alaikum, we are ImanAura Studio
 
-A small digital studio. We make things with purpose: tools that respect people's time, attention and faith.
+A digital studio. We make things with purpose: tools that respect people's time, attention and faith.
 
 ### Breakpad: calm world news for Muslims, without social media
 
